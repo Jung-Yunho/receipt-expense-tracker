@@ -1,0 +1,13 @@
+.mcp.json
+.env
+.claude/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+backend/uploads/
+backend/data/expenses.json
+node_modules/
+dist/
+.DS_Store
